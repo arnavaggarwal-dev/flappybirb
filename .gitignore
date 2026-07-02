@@ -1,0 +1,12 @@
+graphify-out/
+__pycache__/
+*.pyc
+*.pyo
+.kivy/
+kivy-ios/
+FLAPPY-ios/
+*.ipa
+*.xcarchive
+buildozer.spec
+.buildozer/
+bin/
